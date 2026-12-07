@@ -1,8 +1,8 @@
 # Railway-Reservation-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040104
+# Name: Guru Prasad D.R.
+# Date: 07/12/2026
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1290" height="1080" alt="image" src="https://github.com/user-attachments/assets/0aee91dc-e0e4-4754-addb-111d94d5bae1" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1650" height="840" alt="image" src="https://github.com/user-attachments/assets/a2551757-1447-48d3-b0e0-40005149b299" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1344" height="896" alt="image" src="https://github.com/user-attachments/assets/95f64950-db93-4dc1-b427-90bff9d8d241" />
 
 
 
@@ -80,6 +83,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1410" height="840" alt="image" src="https://github.com/user-attachments/assets/8084eb70-c149-48cf-b19e-a40915b74419" />
 
 
 
@@ -98,6 +102,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1092" height="1120" alt="image" src="https://github.com/user-attachments/assets/dff11a2f-cfd0-43f4-be03-9c506f1b2b92" />
 
 
 
@@ -118,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1300" height="924" alt="image" src="https://github.com/user-attachments/assets/7795fae4-0264-48d5-bb88-351fe26c10dd" />
 
 
 
